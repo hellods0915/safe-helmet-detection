@@ -1,0 +1,7 @@
+path: ../datasets/train_val_devide
+train: train/images
+val: val/images
+
+names:
+  0: no-helmet
+  1: helmet
